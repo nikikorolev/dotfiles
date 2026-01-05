@@ -1,0 +1,25 @@
+#### macos ####
+*.DS_Store
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Certificates:
+*.crt
+*.user-ca-bundle
+*.merged-ca-bundle
+
+#### custom ####
+WakaTime.sublime-settings
+.vscode/tags
+Brewfile.lock.json
+private/
