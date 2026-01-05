@@ -1,0 +1,92 @@
+{
+    // Тема и иконки
+    "workbench.colorTheme": "pustota",
+    "workbench.iconTheme": "ayu",
+
+    // Панели и расположение элементов
+    "workbench.activityBar.location": "top",
+    "workbench.sideBar.location": "right",
+    "window.commandCenter": false,     // Скрывает верхнюю панель команд
+    "workbench.startupEditor": "none", // При запуске открывать пустой файл
+
+    // Мини-карта и полосы прокрутки
+    "editor.minimap.enabled": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+
+    // Шрифт
+    "editor.fontSize": 14.5,
+    "terminal.integrated.fontSize": 14,
+
+    // Хлебные крошки - почти полностью отключены для экономии места
+    "breadcrumbs.icons": false,
+    "breadcrumbs.showFiles": false,
+    "breadcrumbs.showKeys": false,
+    "breadcrumbs.symbolPath": "off",
+    "breadcrumbs.showArrays": false,
+    "breadcrumbs.showEvents": false,
+    "breadcrumbs.showFields": false,
+    "breadcrumbs.showClasses": false,
+    "breadcrumbs.showMethods": false,
+    "breadcrumbs.showBooleans": false,
+    "breadcrumbs.showFunctions": false,
+    "breadcrumbs.showConstants": false,
+    "breadcrumbs.showEnumMembers": false,
+    "breadcrumbs.showConstructors": false,
+
+
+    // Отступы и табуляция
+    "editor.detectIndentation": true, // Автоопределение отступов из файла
+    "editor.insertSpaces": false,     // Использовать табы вместо пробелов
+    "notebook.editorOptionsCustomizations": {
+        "editor.tabSize": 4,
+        "editor.indentSize": 4,
+        "editor.insertSpaces": true
+    },
+
+    // Курсор
+    "editor.cursorBlinking": "expand",     // Эффект "расширения"
+    "editor.cursorStyle": "line",          // Линейный курсор
+    "editor.cursorSmoothCaretAnimation": "explicit",
+
+    // Мультикурсор
+    "editor.multiCursorModifier": "ctrlCmd", // Мультикурсор по Ctrl/Cmd
+
+    // Навигация
+    "editor.gotoLocation.multipleDefinitions": "goto", // При переходе к определению с несколькими вариантами
+    "editor.glyphMargin": true,                        // Поле для значков отладки и т.п.
+
+    // Перенос строк
+    "editor.wordWrap": "bounded",           // Перенос с ограничением по ширине
+    "editor.wordWrapColumn": 140,           // Макс. ширина строки перед переносом
+    "editor.wrappingIndent": "same",        // Отступ перенесенной строки как у родительской
+
+    // Скрытие системных и служебных файлов
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/CVS": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/main.dSYM": true,              // Отладочные символы macOS
+        "**/.trunk/*actions/": true,
+        "**/.trunk/*logs/": true,
+        "**/.trunk/*notifications/": true,
+        "**/.trunk/*out/": true,
+        "**/.trunk/*plugins/": true
+    },
+
+    // Поведение проводника
+    "explorer.confirmDelete": false,        // Не спрашивать подтверждение удаления
+    "explorer.confirmDragAndDrop": false,   // Не спрашивать при перетаскивании
+    "explorer.compactFolders": false,       // Показывать папки в виде дерева, не компактно
+
+    // Вкладки редактора
+    "workbench.editor.showIcons": false,         // Без иконок на вкладках
+    "workbench.editor.showTabs": "single",       // Показывать вкладки только при нескольких файлах
+    "workbench.editor.labelFormat": "medium",    // Формат названия вкладки
+    "workbench.editor.tabSizing": "shrink",      // Вкладки сжимаются
+    "window.density.editorTabHeight": "compact", // Компактная высота вкладок
+    "workbench.editor.empty.hint": "hidden"      // Скрыть подсказку в пустой области
+}
